@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <h2>Student Registration Form</h2>
+
+    <form>
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your name" required><br><br>
+
+        <label>Roll No / Student ID:</label>
+        <input type="text" placeholder="Enter ID" required><br><br>
+
+        <label>Course / Branch:</label>
+        <input type="text" placeholder="CSE / ECE / MECH" required><br><br>
+
+        <label>Year / Semester:</label>
+        <input type="text" placeholder="2nd Year / 3-1" required><br><br>
+
+        <label>Email ID:</label>
+        <input type="email" placeholder="example@gmail.com" required><br><br>
+
+        <label>Phone Number:</label>
+        <input type="tel" placeholder="9876543210" required><br><br>
+
+        <button type="submit">Register</button>
+    </form>
+</body>
+</html>
